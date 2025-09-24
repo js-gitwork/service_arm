@@ -5,3 +5,4 @@ argos_packages/
 __pycache__/
 *.argosmodel
 .fuse_hidden*
+GITHUBTOKEN.TXT
