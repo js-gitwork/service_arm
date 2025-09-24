@@ -1,0 +1,7 @@
+venv/
+venv/
+argos_packages/
+*.pyc
+__pycache__/
+*.argosmodel
+.fuse_hidden*
